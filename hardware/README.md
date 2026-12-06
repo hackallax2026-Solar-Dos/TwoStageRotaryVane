@@ -15,6 +15,12 @@ The two-stage design routes first-stage exhaust to a larger second stage so the 
 | [Multi-material fin, transparent outer body](images/fin-transparent.png) | Internal insert profile and outer body |
 | [Mounting study](images/mounting-study.png) | Hand-marked side view of possible mounting points |
 
-The team progressed from compliant flaps to rigid sliding vanes and then to all-TPU sliders. The TPU deformed enough to create excess friction. The multi-material fin separates the functions of holding shape and conforming at the seal. The two fin images document that iteration.
+## Prototype iterations
+
+- **All-TPU flap rotor.** The first prototype [out of the housing](images/tpu-flap-rotor.jpg) and [seated in the housing](images/tpu-flap-in-housing.jpg). The team reported poor sealing, excessive flex and drag.
+- **Rigid plastic rotor with TPU sliders.** [Prototype photo](images/tpu-slider-rotor.jpg). The TPU sliders still flexed excessively and increased friction. Both the rigid and TPU slider versions used nails with their heads removed as shafts. The mechanical arrangement extended the sliders from rest without springs.
+- **Multi-material fin.** The [exterior](images/fin-exterior.png) and [transparent view](images/fin-transparent.png) show a compliant outer body and a stiffer insert intended to limit distortion.
+
+The team estimated blowdown air at roughly −50 to −10 °C. The temperature was not instrumented. Cold stiffening of TPU and durability under repeated cooling and flexing remain open test questions.
 
 [OpenFOAM and modeled boundary inputs](../fw/README.md) cover the earlier compact design study. Pressure containment and loaded electrical power for the exported assembly require bench verification.
