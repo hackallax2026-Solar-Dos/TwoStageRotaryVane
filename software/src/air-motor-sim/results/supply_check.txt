@@ -1,0 +1,25 @@
+﻿Refit hose K = 133.5. Tank-mode check, hose open to air (model vs gauge):
+  t  4.5 s: model 100.4 psig, reading 101 psig, diff -0.6
+  t  8.5 s: model  93.1 psig, reading 92 psig, diff +1.1
+  t 12.5 s: model  86.4 psig, reading 86 psig, diff +0.4
+  t 16.5 s: model  80.1 psig, reading 80 psig, diff +0.1
+  t 22.5 s: model  71.4 psig, reading 72 psig, diff -0.6
+  t 30.5 s: model  61.2 psig, reading 61 psig, diff +0.2
+
+design                                   mode     | avg W peak W ok | tank psig 0/15/30 s | flow g/s
+piston 150cc 40% 1:1 20R                 current  |   273    411 y  |   121    88    64      |  8.6 ->  4.5
+piston 150cc 40% 1:1 20R                 refit    |   214    311 y  |   109    82    62      |  6.9 ->  3.9
+piston 150cc 40% 1:1 20R                 tank     |   227    311 y  |   109    86    68      |  6.9 ->  4.3
+piston 150cc 40% 1:1 20R                 tank121  |   261    356 y  |   121    95    75      |  7.6 ->  4.8
+piston 150cc 40% 1:1 16R                 current  |   273    413 y  |   121    88    64      |  8.4 ->  4.3
+piston 150cc 40% 1:1 16R                 refit    |   216    314 y  |   109    82    62      |  6.7 ->  3.7
+piston 150cc 40% 1:1 16R                 tank     |   231    315 y  |   109    86    69      |  6.7 ->  4.2
+piston 150cc 40% 1:1 16R                 tank121  |   266    360 y  |   121    96    76      |  7.5 ->  4.7
+compound x1.0 off .15 gap .03 4:1 16R    current  |   161    277 y  |   121    88    64      |  8.8 ->  4.9
+compound x1.0 off .15 gap .03 4:1 16R    refit    |   110    186 y  |   109    82    62      |  7.1 ->  4.3
+compound x1.0 off .15 gap .03 4:1 16R    tank     |   117    187 y  |   109    85    66      |  7.1 ->  4.5
+compound x1.0 off .15 gap .03 4:1 16R    tank121  |   145    226 y  |   121    94    74      |  7.8 ->  5.0
+compound x0.75 off .15 gap .03 5:1 20R   current  |   165    280 y  |   121    88    64      |  8.8 ->  4.9
+compound x0.75 off .15 gap .03 5:1 20R   refit    |   115    191 y  |   109    82    62      |  7.1 ->  4.2
+compound x0.75 off .15 gap .03 5:1 20R   tank     |   122    191 y  |   109    85    67      |  7.1 ->  4.5
+compound x0.75 off .15 gap .03 5:1 20R   tank121  |   149    230 y  |   121    94    74      |  7.8 ->  5.0

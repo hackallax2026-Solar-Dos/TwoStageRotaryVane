@@ -1,0 +1,54 @@
+pass 1 HP options: 1134 designs, 9 s elapsed, best so far 166 W
+pass 1 LP options: 1620 designs, 20 s elapsed, best so far 172 W
+pass 2 HP options: 1134 designs, 28 s elapsed, best so far 172 W
+pass 2 LP options: 1620 designs, 39 s elapsed, best so far 172 W
+
+5670 designs in 43 s. Only buildable designs counted. Current design for reference: 16/44 cc, OD 36/51 mm, offset 0.15, 8/8 vanes -> 167 W avg, 249 W peak.
+
+  Best 30 s average W by displacement (best gear, load, bore, rotor, vanes, inlet close), friction grows with vane count (GUESS)
+    HP cc \ LP cc          30          44          66
+               11   168 (G 5)   162 (G 5)   140 (G 5)
+               16   168 (G 5)   172 (G 5)   154 (G 5)
+               24   155 (G 5)   169 (G 5)   162 (G 5)
+
+  Best 30 s average W by displacement (best gear, load, bore, rotor, vanes, inlet close), friction 0.70
+    HP cc \ LP cc          30          44          66
+               11   176 (G 5)   169 (G 5)   146 (G 5)
+               16   176 (G 5)   187 (G 5)   167 (G 5)
+               24   161 (G 5)   176 (G 5)   176 (G 4)
+
+Top designs (friction grows with vane count):
+  gear 5:1, 16 ohm -> avg 172 W, peak 256 W, 5.1 kJ, gen 930 rpm, 4.0 A   (friction 0.70: avg 187 W, peak 279 W)
+      HP 16 cc: OD 44 mm, ID 37.8 mm (offset 3.1 mm), length 19 mm, 8 vanes, inlet 25-110, outlet 200-330 deg; vane margin +2.7 mm, web 3.8 mm
+      LP 44 cc: OD 62 mm, ID 50.8 mm (offset 5.6 mm), length 21 mm, 8 vanes, inlet 55-90, outlet 200-290 deg; vane margin +0.8 mm, web 2.4 mm
+  gear 5:1, 12 ohm -> avg 169 W, peak 254 W, 5.1 kJ, gen 809 rpm, 4.6 A   (friction 0.70: avg 176 W, peak 264 W)
+      HP 24 cc: OD 44 mm, ID 37.8 mm (offset 3.1 mm), length 29 mm, 8 vanes, inlet 25-95, outlet 200-330 deg; vane margin +2.7 mm, web 3.8 mm
+      LP 44 cc: OD 62 mm, ID 50.8 mm (offset 5.6 mm), length 21 mm, 6 vanes, inlet 55-90, outlet 200-290 deg; vane margin +0.8 mm, web 4.1 mm
+  gear 5:1, 20 ohm -> avg 168 W, peak 250 W, 5.0 kJ, gen 1020 rpm, 3.6 A   (friction 0.70: avg 176 W, peak 262 W)
+      HP 11 cc: OD 36 mm, ID 31.0 mm (offset 2.5 mm), length 20 mm, 6 vanes, inlet 30-125, outlet 200-330 deg; vane margin +1.1 mm, web 4.4 mm
+      LP 30 cc: OD 62 mm, ID 50.8 mm (offset 5.6 mm), length 14 mm, 8 vanes, inlet 55-90, outlet 200-290 deg; vane margin +0.8 mm, web 2.4 mm
+  gear 5:1, 20 ohm -> avg 168 W, peak 249 W, 5.0 kJ, gen 1018 rpm, 3.5 A   (friction 0.70: avg 176 W, peak 260 W)
+      HP 16 cc: OD 44 mm, ID 37.8 mm (offset 3.1 mm), length 20 mm, 6 vanes, inlet 30-110, outlet 200-330 deg; vane margin +2.7 mm, web 6.1 mm
+      LP 30 cc: OD 62 mm, ID 50.8 mm (offset 5.6 mm), length 14 mm, 8 vanes, inlet 55-90, outlet 200-290 deg; vane margin +0.8 mm, web 2.4 mm
+  gear 4:1, 20 ohm -> avg 165 W, peak 249 W, 5.0 kJ, gen 1017 rpm, 3.5 A   (friction 0.70: avg 173 W, peak 260 W)
+      HP 16 cc: OD 44 mm, ID 37.8 mm (offset 3.1 mm), length 20 mm, 6 vanes, inlet 30-110, outlet 200-330 deg; vane margin +2.7 mm, web 6.1 mm
+      LP 44 cc: OD 62 mm, ID 50.8 mm (offset 5.6 mm), length 21 mm, 8 vanes, inlet 55-90, outlet 200-290 deg; vane margin +0.8 mm, web 2.4 mm
+
+Sensitivity: best average W with one value fixed (everything else free, buildable only; '-' = cannot be built)
+  HP OD (bore) mm              30: 158  36: 170  44: 172
+  HP offset / housing radius   0.1: 167  0.14: 172  0.18: -
+  HP vanes                     6: 171  8: 172  10: 169
+  HP inlet close deg           95: 170  110: 172  125: 170
+  HP displacement cc           11: 165  16: 172  24: 168
+  LP OD (bore) mm              42: 160  51: 166  62: 172
+  LP offset / housing radius   0.1: 163  0.14: 169  0.18: 172
+  LP vanes                     6: 169  8: 172  10: 167
+  LP inlet close deg           75: 166  90: 172  105: 168
+  LP displacement cc           30: 166  44: 172  66: 160
+  gear ratio                   3: 155  4: 164  5: 172
+
+Best design after a full port-timing sweep (6812 designs, 62 s total):
+  HP 16 cc: OD 44 mm, ID 37.8 mm (offset 3.1 mm), length 19 mm, 8 vanes, inlet 25-110, outlet 200-330 deg; vane margin +2.7 mm, web 3.8 mm
+  LP 44 cc: OD 62 mm, ID 50.8 mm (offset 5.6 mm), length 21 mm, 8 vanes, inlet 55-90, outlet 200-290 deg; vane margin +0.8 mm, web 2.4 mm
+  friction grows with vane count: gear 5:1, 16 ohm -> avg 172 W, peak 256 W, 5.1 kJ, gen 930 rpm, 4.0 A, tip 18 m/s
+  friction 0.70: gear 5:1, 16 ohm -> avg 187 W, peak 279 W, 5.6 kJ, gen 970 rpm, 4.2 A, tip 19 m/s

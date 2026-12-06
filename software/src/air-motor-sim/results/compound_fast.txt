@@ -1,0 +1,23 @@
+162 compound designs in 3.0 s (18 ms each), 162 within generator/tip limits
+Supply: 15 gal tank from 121 psig drained by each design's own flow, 25 ft 1/4" hose (supply.py)
+
+Leak gap 0.0300 mm
+  best overall  : x0.75 (16/44 cc) off 0.30 2-face G 5 RL 16 gap 0.030 mm ->  5.2 kJ, avg  173 W, peak  263 W, gen 942 rpm, 4.1 A, vane margin -13.6 mm
+  best buildable: x0.75 (16/44 cc) off 0.15 2-face G 5 RL 16 gap 0.030 mm ->  4.6 kJ, avg  152 W, peak  233 W, gen 886 rpm, 3.8 A, vane margin +0.4 mm
+    size x0.75 buildable: avg  152 W, peak  233 W (G 5, 16 ohm)
+    size x1.00 buildable: avg  147 W, peak  228 W (G 5, 12 ohm)
+    size x1.50 buildable: avg  133 W, peak  212 W (G 3, 12 ohm)
+
+Leak gap 0.0150 mm
+  best overall  : x0.75 (16/44 cc) off 0.30 2-face G 5 RL 12 gap 0.015 mm ->  7.2 kJ, avg  239 W, peak  341 W, gen 938 rpm, 5.4 A, vane margin -13.6 mm
+  best buildable: x0.75 (16/44 cc) off 0.15 2-face G 5 RL 12 gap 0.015 mm ->  6.7 kJ, avg  223 W, peak  319 W, gen 907 rpm, 5.2 A, vane margin +0.4 mm
+    size x0.75 buildable: avg  223 W, peak  319 W (G 5, 12 ohm)
+    size x1.00 buildable: avg  219 W, peak  317 W (G 4, 12 ohm)
+    size x1.50 buildable: avg  210 W, peak  308 W (G 3, 12 ohm)
+
+Leak gap 0.0075 mm
+  best overall  : x0.75 (16/44 cc) off 0.30 2-face G 5 RL 12 gap 0.008 mm ->  8.3 kJ, avg  277 W, peak  387 W, gen 997 rpm, 5.7 A, vane margin -13.6 mm
+  best buildable: x0.75 (16/44 cc) off 0.15 2-face G 5 RL 12 gap 0.008 mm ->  8.0 kJ, avg  265 W, peak  369 W, gen 975 rpm, 5.6 A, vane margin +0.4 mm
+    size x0.75 buildable: avg  265 W, peak  369 W (G 5, 12 ohm)
+    size x1.00 buildable: avg  264 W, peak  370 W (G 4, 12 ohm)
+    size x1.50 buildable: avg  257 W, peak  365 W (G 3, 12 ohm)

@@ -1,0 +1,61 @@
+360 designs in 6.1 s (vectorized; the per-design solver took ~15 s each)
+
+Buildability: RETAIN 40%, hub radius 6 mm. Margin > 0 means the vanes fit.
+ size offset margin mm
+ 0.75   0.15       0.4
+ 0.75   0.20      -3.6
+ 0.75   0.25      -8.1
+ 0.75   0.30     -13.6
+ 0.75   0.35     -19.1
+ 0.75   0.40     -24.7
+ 1.00   0.15       1.0
+ 1.00   0.20      -3.3
+ 1.00   0.25      -8.3
+ 1.00   0.30     -14.4
+ 1.00   0.35     -20.5
+ 1.00   0.40     -26.5
+ 1.50   0.15       2.0
+ 1.50   0.20      -2.9
+ 1.50   0.25      -8.7
+ 1.50   0.30     -15.6
+ 1.50   0.35     -22.6
+ 1.50   0.40     -29.5
+ 2.00   0.15       2.8
+ 2.00   0.20      -2.6
+ 2.00   0.25      -8.9
+ 2.00   0.30     -16.6
+ 2.00   0.35     -24.2
+ 2.00   0.40     -31.9
+
+== gap 0.0300 mm
+  best overall:   size x0.75 (16/44 cc) off 0.35 gap 0.0300 G 5 RL 20 -> avg  171 W, peak  262 W, gen 1044 rpm, 3.6 A, tip 19 m/s, margin -19.1 mm
+  best buildable: size x0.75 (16/44 cc) off 0.15 gap 0.0300 G 5 RL 20 -> avg  149 W, peak  230 W, gen 978 rpm, 3.4 A, tip 15 m/s, margin +0.4 mm
+  best average by offset (any size):
+    size x0.75 (16/44 cc) off 0.15 gap 0.0300 G 5 RL 20 -> avg  149 W, peak  230 W, gen 978 rpm, 3.4 A, tip 15 m/s, margin +0.4 mm
+    size x0.75 (16/44 cc) off 0.20 gap 0.0300 G 5 RL 20 -> avg  162 W, peak  247 W, gen 1015 rpm, 3.5 A, tip 16 m/s, margin -3.6 mm
+    size x0.75 (16/44 cc) off 0.25 gap 0.0300 G 5 RL 20 -> avg  168 W, peak  256 W, gen 1033 rpm, 3.6 A, tip 17 m/s, margin -8.1 mm
+    size x0.75 (16/44 cc) off 0.30 gap 0.0300 G 5 RL 20 -> avg  171 W, peak  260 W, gen 1041 rpm, 3.6 A, tip 18 m/s, margin -13.6 mm
+    size x0.75 (16/44 cc) off 0.35 gap 0.0300 G 5 RL 20 -> avg  171 W, peak  262 W, gen 1044 rpm, 3.6 A, tip 19 m/s, margin -19.1 mm
+    size x0.75 (16/44 cc) off 0.40 gap 0.0300 G 5 RL 20 -> avg  171 W, peak  261 W, gen 1043 rpm, 3.6 A, tip 19 m/s, margin -24.7 mm
+
+== gap 0.0150 mm
+  best overall:   size x0.75 (16/44 cc) off 0.35 gap 0.0150 G 4 RL 16 -> avg  234 W, peak  335 W, gen 1061 rpm, 4.6 A, tip 15 m/s, margin -19.1 mm
+  best buildable: size x0.75 (16/44 cc) off 0.15 gap 0.0150 G 4 RL 16 -> avg  218 W, peak  312 W, gen 1025 rpm, 4.4 A, tip 13 m/s, margin +0.4 mm
+  best average by offset (any size):
+    size x0.75 (16/44 cc) off 0.15 gap 0.0150 G 4 RL 16 -> avg  218 W, peak  312 W, gen 1025 rpm, 4.4 A, tip 13 m/s, margin +0.4 mm
+    size x0.75 (16/44 cc) off 0.20 gap 0.0150 G 4 RL 16 -> avg  227 W, peak  325 W, gen 1046 rpm, 4.5 A, tip 13 m/s, margin -3.6 mm
+    size x0.75 (16/44 cc) off 0.25 gap 0.0150 G 4 RL 16 -> avg  231 W, peak  331 W, gen 1055 rpm, 4.6 A, tip 14 m/s, margin -8.1 mm
+    size x0.75 (16/44 cc) off 0.30 gap 0.0150 G 4 RL 16 -> avg  233 W, peak  334 W, gen 1060 rpm, 4.6 A, tip 15 m/s, margin -13.6 mm
+    size x0.75 (16/44 cc) off 0.35 gap 0.0150 G 4 RL 16 -> avg  234 W, peak  335 W, gen 1061 rpm, 4.6 A, tip 15 m/s, margin -19.1 mm
+    size x0.75 (16/44 cc) off 0.40 gap 0.0150 G 4 RL 16 -> avg  234 W, peak  335 W, gen 1061 rpm, 4.6 A, tip 16 m/s, margin -24.7 mm
+
+== gap 0.0075 mm
+  best overall:   size x0.75 (16/44 cc) off 0.40 gap 0.0075 G 4 RL 16 -> avg  273 W, peak  381 W, gen 1132 rpm, 4.9 A, tip 17 m/s, margin -24.7 mm
+  best buildable: size x0.75 (16/44 cc) off 0.15 gap 0.0075 G 4 RL 16 -> avg  261 W, peak  364 W, gen 1106 rpm, 4.8 A, tip 14 m/s, margin +0.4 mm
+  best average by offset (any size):
+    size x0.75 (16/44 cc) off 0.15 gap 0.0075 G 4 RL 16 -> avg  261 W, peak  364 W, gen 1106 rpm, 4.8 A, tip 14 m/s, margin +0.4 mm
+    size x0.75 (16/44 cc) off 0.20 gap 0.0075 G 4 RL 16 -> avg  268 W, peak  373 W, gen 1120 rpm, 4.8 A, tip 14 m/s, margin -3.6 mm
+    size x0.75 (16/44 cc) off 0.25 gap 0.0075 G 4 RL 16 -> avg  271 W, peak  377 W, gen 1127 rpm, 4.9 A, tip 15 m/s, margin -8.1 mm
+    size x0.75 (16/44 cc) off 0.30 gap 0.0075 G 4 RL 16 -> avg  272 W, peak  380 W, gen 1130 rpm, 4.9 A, tip 16 m/s, margin -13.6 mm
+    size x0.75 (16/44 cc) off 0.35 gap 0.0075 G 4 RL 16 -> avg  273 W, peak  381 W, gen 1132 rpm, 4.9 A, tip 16 m/s, margin -19.1 mm
+    size x0.75 (16/44 cc) off 0.40 gap 0.0075 G 4 RL 16 -> avg  273 W, peak  381 W, gen 1132 rpm, 4.9 A, tip 17 m/s, margin -24.7 mm

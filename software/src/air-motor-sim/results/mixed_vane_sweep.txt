@@ -1,0 +1,45 @@
+HP timing sweep: 3910 designs, 60 s elapsed
+LP timing sweep: 4268 designs, 101 s elapsed
+
+8658 designs in 107 s. Rows = HP vane count, columns = LP vane count. * = a rotor web is too thin.
+Rotor web between 3 mm slots, mm:  HP 4: 7.0, 6: 3.7, 8: 2.0, 10: 1.0   LP 4: 11.0, 6: 6.3, 8: 4.0, 10: 2.6, 12: 1.7
+
+  30 s average W, friction grows with vane count (GUESS, mean of the two counts)
+    HP \ LP       4      6      8     10     12
+          4    143    156    164    164    163 
+          6    153    163    167    166    163 
+          8    157    165    167    164    160 
+         10    157*   162*   163*   160*   155*
+
+  peak W (best 1 s), friction grows with vane count (GUESS, mean of the two counts)
+    HP \ LP       4      6      8     10     12
+          4    217    239    245    244    242 
+          6    230    245    250    247    243 
+          8    234    246    249    245    238 
+         10    232*   242*   243*   238*   231*
+
+  30 s average W, friction 0.70 for every pair
+    HP \ LP       4      6      8     10     12
+          4    132    150    164    171    177 
+          6    147    163    174    180    186 
+          8    157    172    181    187    191 
+         10    164*   177*   187*   191*   195*
+
+  peak W (best 1 s), friction 0.70 for every pair
+    HP \ LP       4      6      8     10     12
+          4    201    229    245    254    264 
+          6    222    245    259    268    275 
+          8    234    257    271    277    283 
+         10    242*   263*   277*   284*   289*
+
+Best pairs that can be slotted (angles: inlet opens/closes, outlet opens/closes, deg from the seal line):
+  friction grows with vane count
+    HP  6 / LP  8 vanes: HP  30/110/210/330  LP   55/90/200/290  G 5 RL 16 -> avg 167 W, peak 250 W
+    HP  8 / LP  8 vanes: HP  25/110/200/330  LP   55/90/200/290  G 5 RL 16 -> avg 167 W, peak 249 W
+    HP  6 / LP 10 vanes: HP  30/110/210/330  LP   55/90/200/290  G 5 RL 16 -> avg 166 W, peak 247 W
+    HP  8 / LP  6 vanes: HP  25/110/200/330  LP   55/90/200/290  G 5 RL 16 -> avg 165 W, peak 246 W
+  friction 0.70
+    HP  8 / LP 12 vanes: HP  25/110/200/330  LP   40/90/180/310  G 5 RL 12 -> avg 191 W, peak 283 W
+    HP  8 / LP 10 vanes: HP  25/110/200/330  LP   40/90/180/310  G 5 RL 12 -> avg 187 W, peak 277 W
+    HP  6 / LP 12 vanes: HP  30/110/210/330  LP   40/90/180/310  G 5 RL 12 -> avg 186 W, peak 275 W
+    HP  8 / LP  8 vanes: HP  25/110/200/330  LP   55/90/200/290  G 5 RL 16 -> avg 181 W, peak 271 W

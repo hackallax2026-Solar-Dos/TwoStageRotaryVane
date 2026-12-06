@@ -1,0 +1,38 @@
+FoamFile
+{
+    format ascii;
+    class dictionary;
+    object controlDict;
+}
+application foamRun;
+solver fluid;
+startFrom startTime;
+startTime 0;
+stopAt endTime;
+endTime 0.0002;
+deltaT 1e-8;
+adjustTimeStep yes;
+maxCo 0.2;
+maxDeltaT 2e-6;
+writeControl adjustableRunTime;
+writeInterval 0.0001;
+runTimeModifiable yes;
+
+functions
+{
+    inletMassFlow
+    {
+        type surfaceFieldValue;
+        libs ("libfieldFunctionObjects.so");
+        regionType patch;
+        name inlet;
+        operation sum;
+        fields (phi);
+        writeFields false;
+    }
+    outletMassFlow
+    {
+        $inletMassFlow;
+        name outlet;
+    }
+}
