@@ -1,0 +1,26 @@
+FoamFile
+{
+    format ascii;
+    class volScalarField;
+    object T;
+}
+dimensions [0 0 0 1 0 0 0];
+internalField uniform @inlet_temperature_k@;
+boundaryField
+{
+    inlet
+    {
+        type fixedValue;
+        value uniform @inlet_temperature_k@;
+    }
+    outlet
+    {
+        type inletOutlet;
+        inletValue uniform @inlet_temperature_k@;
+        value uniform @inlet_temperature_k@;
+    }
+    "(housing|rotorVanes)"
+    {
+        type zeroGradient;
+    }
+}

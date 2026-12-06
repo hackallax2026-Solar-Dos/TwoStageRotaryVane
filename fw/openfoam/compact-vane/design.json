@@ -1,0 +1,58 @@
+{
+  "units": {
+    "length": "mm",
+    "angle": "degrees clockwise from minimum gap, viewed from port face",
+    "pressure": "Pa absolute",
+    "temperature": "K"
+  },
+  "nominal_operating_point": {
+    "vane_shaft_rpm": 4000,
+    "generator_rpm": 2000,
+    "reduction": 2,
+    "load_ohm": 12,
+    "rotor_phase_deg": 14,
+    "working_air": "dry air"
+  },
+  "shared": {
+    "vane_count": 6,
+    "shaft_diameter_mm": 8.0,
+    "minimum_radial_gap_mm": 0.08,
+    "rotor_end_gap_per_face_mm": 0.06,
+    "vane_tip_gap_mm": 0.04,
+    "vane_thickness_mm": 3.00,
+    "slot_width_mm": 3.08,
+    "vane_axial_reduction_mm": 0.03,
+    "port_radial_area_fractions": [0.15, 0.85],
+    "port_reference_extension_mm": 4.0,
+    "transfer_bore_mm": [8.0, 10.0],
+    "outlet_angles_deg": [205.0, 325.0]
+  },
+  "stages": {
+    "hp": {
+      "bore_mm": 48.0,
+      "eccentricity_mm": 3.36,
+      "rotor_outer_diameter_mm": 41.12,
+      "rotor_length_mm": 23.30,
+      "vane_radial_length_mm": 12.00,
+      "vane_axial_length_mm": 23.27,
+      "slot_depth_mm": 12.70,
+      "inlet_angles_deg": [30.0, 95.0],
+      "inlet_pressure_pa": 473642,
+      "outlet_pressure_pa": 290241,
+      "inlet_temperature_k": 294
+    },
+    "lp": {
+      "bore_mm": 64.0,
+      "eccentricity_mm": 5.12,
+      "rotor_outer_diameter_mm": 53.60,
+      "rotor_length_mm": 27.50,
+      "vane_radial_length_mm": 18.00,
+      "vane_axial_length_mm": 27.47,
+      "slot_depth_mm": 18.70,
+      "inlet_angles_deg": [30.0, 75.0],
+      "inlet_pressure_pa": 248183,
+      "outlet_pressure_pa": 101325,
+      "inlet_temperature_k": 250
+    }
+  }
+}
