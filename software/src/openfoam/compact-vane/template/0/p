@@ -1,0 +1,28 @@
+FoamFile
+{
+    format ascii;
+    class volScalarField;
+    object p;
+}
+dimensions [1 -1 -2 0 0 0 0];
+internalField uniform @outlet_pressure_pa@;
+boundaryField
+{
+    inlet
+    {
+        type totalPressure;
+        p0 uniform @inlet_pressure_pa@;
+        psi psi;
+        gamma 1.4;
+        value uniform @inlet_pressure_pa@;
+    }
+    outlet
+    {
+        type fixedValue;
+        value uniform @outlet_pressure_pa@;
+    }
+    "(housing|rotorVanes)"
+    {
+        type zeroGradient;
+    }
+}

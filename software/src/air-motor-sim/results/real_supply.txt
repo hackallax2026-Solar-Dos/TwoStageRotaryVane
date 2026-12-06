@@ -1,0 +1,40 @@
+Hose fit: K = 133.5 (fL/D + fittings), choked below P_out/P_in = 0.085
+Check, tank balance with the hose open to air vs gauge readings:
+  t= 4.5s model 100.4 psig, reading 101 psig (-0.6)
+  t= 8.5s model  93.1 psig, reading 92 psig (+1.1)
+  t=12.5s model  86.4 psig, reading 86 psig (+0.4)
+  t=16.5s model  80.1 psig, reading 80 psig (+0.1)
+  t=22.5s model  71.4 psig, reading 72 psig (-0.6)
+  t=30.5s model  61.2 psig, reading 61 psig (+0.2)
+Run start: tank 121 psig static, engine attached, tank drains at the engine's flow
+
+291 piston/vane runs in 24.4 s, 54 compound runs in 2.6 s
+
+== compound: best average
+   compound x0.75 (16/44cc) off 0.30 2-face G 5 RL 16.0  [HP 36x14 e5.5, LP 51x19 e7.6; inlet 47, transfer 36 mm2] ->   5.2 kJ, avg   173 W, peak   263 W, gen 942 rpm, 4.1 A, tip 16 m/s
+   best peak
+   compound x0.75 (16/44cc) off 0.30 2-face G 5 RL 16.0  [HP 36x14 e5.5, LP 51x19 e7.6; inlet 47, transfer 36 mm2] ->   5.2 kJ, avg   173 W, peak   263 W, gen 942 rpm, 4.1 A, tip 16 m/s
+
+== vane: best average
+   vane  15cc off 0.35 close 50% (77deg) 2-face G 8 RL 30  [35mm bore x 11mm, inlet 28mm2] ->   4.9 kJ, avg   162 W, peak   242 W, gen 1220 rpm, 2.9 A, tip 24 m/s
+   best peak
+   vane  20cc off 0.35 close 50% (77deg) 2-face G 8 RL 20  [39mm bore x 13mm, inlet 34mm2] ->   4.9 kJ, avg   162 W, peak   243 W, gen 1005 rpm, 3.5 A, tip 22 m/s
+
+== piston: best average
+   piston single 225cc cutoff  30%  G 1.00 RL 12 ->   8.1 kJ, avg   269 W, peak   368 W, gen 972 rpm, 5.6 A
+   best peak
+   piston single 225cc cutoff  30%  G 1.00 RL 12 ->   8.1 kJ, avg   269 W, peak   368 W, gen 972 rpm, 5.6 A
+
+Compound, best average by offset and ports:
+  compound x0.75 (16/44cc) off 0.15 2-face G 5 RL 16.0  [HP 36x27 e2.7, LP 51x38 e3.8; inlet 30, transfer 24 mm2] ->   4.6 kJ, avg   152 W, peak   233 W, gen 886 rpm, 3.8 A, tip 14 m/s
+  compound x0.75 (16/44cc) off 0.30 2-face G 5 RL 16.0  [HP 36x14 e5.5, LP 51x19 e7.6; inlet 47, transfer 36 mm2] ->   5.2 kJ, avg   173 W, peak   263 W, gen 942 rpm, 4.1 A, tip 16 m/s
+
+Single vane, best average by offset (two-face ports):
+  vane  15cc off 0.15 close 60% (79deg) 2-face G 8 RL 20  [35mm bore x 27mm, inlet 19mm2] ->   4.3 kJ, avg   145 W, peak   216 W, gen 947 rpm, 3.3 A, tip 16 m/s
+  vane  20cc off 0.30 close 50% (75deg) 2-face G 8 RL 20  [39mm bore x 15mm, inlet 30mm2] ->   4.8 kJ, avg   161 W, peak   241 W, gen 1002 rpm, 3.5 A, tip 21 m/s
+  vane  15cc off 0.35 close 50% (77deg) 2-face G 8 RL 30  [35mm bore x 11mm, inlet 28mm2] ->   4.9 kJ, avg   162 W, peak   242 W, gen 1220 rpm, 2.9 A, tip 24 m/s
+
+Piston, best average by cutoff:
+  piston single 150cc cutoff  50%  G 1.00 RL 12 ->   7.7 kJ, avg   258 W, peak   348 W, gen 946 rpm, 5.4 A
+  piston single 150cc cutoff  40%  G 1.00 RL 12 ->   8.0 kJ, avg   267 W, peak   360 W, gen 962 rpm, 5.5 A
+  piston single 225cc cutoff  30%  G 1.00 RL 12 ->   8.1 kJ, avg   269 W, peak   368 W, gen 972 rpm, 5.6 A

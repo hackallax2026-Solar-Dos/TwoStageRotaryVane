@@ -1,0 +1,4 @@
+*.sh text eol=lf
+software/src/openfoam/vane/vaneMotion/** text eol=lf
+software/src/openfoam/**/*.py text eol=lf
+*.png binary

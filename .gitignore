@@ -1,0 +1,5 @@
+__pycache__/
+software/src/openfoam/vane/build/
+software/src/openfoam/vane/vaneMotion/Make/linux*/
+software/src/openfoam/vane/vaneMotion/lnInclude/
+software/src/openfoam/compact-vane/runs/

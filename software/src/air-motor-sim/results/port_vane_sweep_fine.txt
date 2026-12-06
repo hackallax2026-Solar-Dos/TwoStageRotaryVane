@@ -1,0 +1,108 @@
+Check vs compound_fast.py (6 vanes, 70%/50% cutoff, its port areas, free LP exhaust):
+  HP stage coefficients differ by 2.1e-13; avg 152 W, peak 233 W (compound_fast.txt: 149 W avg at G 5, 20 ohm; 152 W at 16 ohm)
+  old cutoffs as port angles: HP inlet closes 90 deg, LP inlet closes 67 deg from the seal
+  same timing with ports sized from the timing + LP exhaust port: avg 151 W, peak 231 W
+
+pass 1 HP sweep: 2412 designs, 21 s elapsed; N6 25/105/210/310, N7 26/110/206/334, N8 25/110/200/330, N9 25/115/200/330
+pass 1 LP sweep: 2412 designs, 37 s elapsed; N6 10/80/190/290, N7 10/85/190/310, N8 55/90/190/290, N9 55/95/190/290
+pass 2 HP sweep: 2412 designs, 53 s elapsed; N6 40/105/210/310, N7 25/105/200/330, N8 25/110/200/330, N9 25/110/200/330
+pass 2 LP sweep: 2412 designs, 67 s elapsed; N6 10/80/190/290, N7 10/85/190/310, N8 55/90/190/290, N9 55/95/190/290
+
+HP inlet close x LP inlet close crossed (other edges at their best), average W:
+  N = 6: best HP 105 / LP 80 -> 164 W
+      LP ic:    75    80    85    90    95   100   105
+   HP ic  95   162   163   163   162   160   158   156
+   HP ic 100   163   164   164   163   161   159   156
+   HP ic 105   163   164   164   163   161   159   156
+   HP ic 110   163   164   163   162   161   158   156
+   HP ic 115   162   163   163   162   160   158   155
+   HP ic 120   162   162   162   161   159   157   154
+   HP ic 125   161   162   161   160   158   156   153
+  N = 7: best HP 105 / LP 85 -> 167 W
+      LP ic:    75    80    85    90    95   100   105
+   HP ic  95   162   165   165   165   164   162   160
+   HP ic 100   164   166   166   166   165   163   161
+   HP ic 105   164   166   167   166   165   163   161
+   HP ic 110   164   166   167   166   165   163   161
+   HP ic 115   164   166   166   166   165   163   161
+   HP ic 120   163   165   165   165   164   162   160
+   HP ic 125   163   164   165   164   163   161   159
+  N = 8: best HP 110 / LP 90 -> 167 W
+      LP ic:    75    80    85    90    95   100   105
+   HP ic  95   153   160   163   164   164   163   161
+   HP ic 100   155   161   165   166   166   165   163
+   HP ic 105   156   162   165   167   166   165   164
+   HP ic 110   156   162   166   167   166   165   164
+   HP ic 115   156   162   165   166   166   165   163
+   HP ic 120   156   162   165   166   165   164   162
+   HP ic 125   155   161   164   165   164   163   161
+  N = 9: best HP 110 / LP 95 -> 164 W
+      LP ic:    75    80    85    90    95   100   105
+   HP ic  95   148   155   159   161   161   160   159
+   HP ic 100   150   157   161   163   163   162   161
+   HP ic 105   151   158   162   164   164   163   162
+   HP ic 110   152   159   162   164   164   164   162
+   HP ic 115   152   159   162   164   164   163   162
+   HP ic 120   152   158   162   164   164   163   161
+   HP ic 125   151   158   161   163   163   162   160
+
+9940 designs in 74 s. Angles are degrees from the seal line, in the direction of rotation.
+Best timing per vane count (inlet opens/closes, outlet opens/closes), gear and load re-picked:
+
+  friction grows with vane count (GUESS)
+    N   eta   HP io/ic/eo/ec   LP io/ic/eo/ec HP exp LP exp   G  RL  avg W peak W    kJ gen rpm     A web mm
+    6  0.70   40/105/210/310    10/80/190/290   1.22   1.55   5  16    164    249   4.9     916   4.0    3.7
+    7  0.67   25/105/200/330    10/85/190/310   1.26   1.57   5  16    167    251   5.0     920   4.0    2.7
+    8  0.65   25/110/200/330    55/90/190/290   1.25   1.55   5  16    167    249   5.0     915   4.0    2.0
+    9  0.62   25/110/200/330    55/95/190/290   1.28   1.51   5  16    164    244   4.9     907   3.9    1.4  (web too thin)
+
+  friction 0.70 for every N
+    N   eta   HP io/ic/eo/ec   LP io/ic/eo/ec HP exp LP exp   G  RL  avg W peak W    kJ gen rpm     A web mm
+    6  0.70   40/105/210/310    10/80/190/290   1.22   1.55   5  16    164    249   4.9     916   4.0    3.7
+    7  0.70   25/105/200/330    10/85/190/310   1.26   1.57   5  12    174    260   5.2     819   4.7    2.7
+    8  0.70   25/110/200/330    55/90/190/290   1.25   1.55   5  16    181    271   5.4     955   4.1    2.0
+    9  0.70   25/110/200/330    55/95/190/290   1.28   1.51   5  16    188    278   5.6     968   4.2    1.4  (web too thin)
+
+  HP/LP exp = volume at outlet opening / volume at cutoff. web = rotor material between 3 mm vane slots at the slot bottom (HP rotor), needs >= 1.5 mm.
+
+Sensitivity: best average W with one port edge fixed (other three edges of that stage free, other stage at its best)
+  HP inlet opens   at     10    25    40    55    70 deg
+      N =  6                 163   164   164   162   160
+      N =  7                 166   167   166   163   160
+      N =  8                 165   167   166   163   160
+      N =  9                 164   164   163   160   157
+  HP inlet closes  at     95   100   105   110   115   120   125 deg
+      N =  6                 163   164   164   164   163   162   162
+      N =  7                 165   166   167   167   166   165   165
+      N =  8                 164   166   167   167   166   166   165
+      N =  9                 161   163   164   164   164   164   163
+  HP outlet opens  at    190   200   210   220 deg
+      N =  6                 163   164   164   163
+      N =  7                 166   167   167   166
+      N =  8                 166   167   166   165
+      N =  9                 164   164   164   163
+  HP outlet closes at    270   290   310   330   350 deg
+      N =  6                 157   162   164   164   162
+      N =  7                 158   163   166   167   162
+      N =  8                 158   163   166   167   165
+      N =  9                 155   160   163   164   162
+  LP inlet opens   at     10    25    40    55    70 deg
+      N =  6                 164   164   163   163   162
+      N =  7                 167   165   166   167   166
+      N =  8                 166   165   166   167   165
+      N =  9                 162   162   164   164   163
+  LP inlet closes  at     75    80    85    90    95   100   105 deg
+      N =  6                 163   164   164   163   163   161   160
+      N =  7                 164   166   167   167   166   165   164
+      N =  8                 163   165   166   167   166   165   164
+      N =  9                 159   161   163   164   164   164   162
+  LP outlet opens  at    190   200   210   220 deg
+      N =  6                 164   164   164   163
+      N =  7                 167   167   166   166
+      N =  8                 167   167   166   166
+      N =  9                 164   164   164   163
+  LP outlet closes at    270   290   310   330   350 deg
+      N =  6                 162   164   164   161   158
+      N =  7                 166   167   167   165   157
+      N =  8                 165   167   166   165   163
+      N =  9                 163   164   164   162   158

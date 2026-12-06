@@ -1,0 +1,19 @@
+== 1-2. Inlet conditions, best designs, and piston with inlet valve loss
+piston 150cc 40% no valve loss, 1:1 20R      avg  261 W pk  356 | inlet psig 52.0/45.7/40.4 | flow g/s  7.6-> 4.8 | air  183 g | 42.8 J/g
+piston 150cc 40% valve 60mm2 1:1 16R         avg  265 W pk  360 | inlet psig 57.3/50.3/44.4 | flow g/s  7.4-> 4.7 | air  178 g | 44.7 J/g | inside psig 57/50/44
+piston 150cc 40% valve 60mm2 1:1 20R         avg  261 W pk  355 | inlet psig 52.3/46.0/40.6 | flow g/s  7.6-> 4.8 | air  183 g | 42.8 J/g | inside psig 52/46/40
+piston 150cc 40% valve 40mm2 1:1 16R         avg  265 W pk  359 | inlet psig 57.7/50.6/44.6 | flow g/s  7.4-> 4.7 | air  178 g | 44.6 J/g | inside psig 57/50/44
+piston 150cc 40% valve 40mm2 1:1 20R         avg  260 W pk  354 | inlet psig 52.8/46.3/40.8 | flow g/s  7.6-> 4.8 | air  182 g | 42.7 J/g | inside psig 52/46/40
+piston 150cc 40% valve 25mm2 1:1 16R         avg  263 W pk  356 | inlet psig 58.9/51.3/45.1 | flow g/s  7.4-> 4.6 | air  177 g | 44.6 J/g | inside psig 57/50/44
+piston 150cc 40% valve 25mm2 1:1 20R         avg  258 W pk  351 | inlet psig 54.2/47.2/41.5 | flow g/s  7.6-> 4.8 | air  182 g | 42.7 J/g | inside psig 52/46/40
+compound 22/59 off .30 2-face 4:1 16R        avg  165 W pk  253 | inlet psig 46.2/39.1/33.1 | flow g/s  7.8-> 5.0 | air  189 g | 26.1 J/g | inside psig 46/39/33
+vane 20cc off .35 50% 8:1 30R                avg  155 W pk  235 | inlet psig 32.3/27.2/23.0 | flow g/s  8.2-> 5.2 | air  198 g | 23.5 J/g | inside psig 30/26/22
+
+== 3. Leakage at t = 0 (inlet pressure and speed from the runs above)
+single vane: flow 8.21 g/s, leak 2.31 g/s (28%), leak area 4.0 mm2
+compound: flow 7.84 g/s, HP leak 3.21 g/s, LP leak 2.44 g/s; HP in 45.6, HP out 16.9, LP in 15.2 psig
+
+== 4. Vane leak gap sweep (best of a few gear/load pairs)
+gap 0.030 mm: compound avg 165 W peak 253 W | single vane avg 155 W peak 235 W
+gap 0.015 mm: compound avg 230 W peak 334 W | single vane avg 210 W peak 301 W
+gap 0.000 mm: compound avg 316 W peak 431 W | single vane avg 291 W peak 387 W

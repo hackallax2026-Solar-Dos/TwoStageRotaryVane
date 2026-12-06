@@ -1,0 +1,24 @@
+Recommended compound vane motor (geometry_sweep.py --big). Angles from the seal line, in the direction of rotation.
+
+                                                                HP            LP
+Displacement, cc/rev                                            16            44
+Housing bore (OD), mm                                         44.0          62.0
+Rotor diameter (ID), mm                                       37.8          51.5
+Rotor offset, mm                                              3.08          5.27
+Axial length (rotor and vane), mm                             19.3          22.0
+Vanes                                                            8             8
+Vane radial length, min, mm                                   10.3          17.6
+Vane travel in and out, mm                                     6.2          10.5
+Slot depth (= vane length), slot-bottom radius, mm     10.3, R 8.7   17.6, R 8.2
+Rotor web between 3 mm slots at slot bottom, mm                3.8           3.4
+Vane spacing, deg                                               45            45
+Inlet port, deg                                          25 to 110      55 to 90
+Outlet port, deg                                        200 to 330    200 to 290
+Inlet port area per face (model), mm2                           39            39
+Outlet port area per face (model), mm2                         105           226
+Max crescent gap (opposite the seal), mm                       6.2          10.5
+Expansion ratio (volume at outlet open / at cutoff)           1.24          1.60
+
+Common: shaft 8 mm, hub radius 6 mm, vane thickness 3 mm, ports on both end faces of each stage,
+LP housing clocked 200 deg from HP, gear 5:1 to the Baldor 2 hp, 16 ohm load.
+Placeholders (not designed): end plates, middle plate, housing wall.
